@@ -86,7 +86,6 @@ O código foi organizado em funções que representam as etapas do DES:
     * Digite **`3`** → para sair.
 
 ### 📌 Exemplo de Uso
-    ```
     === DES EM PYTHON ===
     1 - Cifrar
     2 - Decifrar
@@ -95,5 +94,5 @@ O código foi organizado em funções que representam as etapas do DES:
     Chave (8 chars): segred0!
     Mensagem: mensagem
     Cifrado HEX: 85a90e4bd1c3a2ff
-    ```
+
 
